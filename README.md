@@ -1,6 +1,6 @@
 # Deepak Mandati — Portfolio
 
-A modern, responsive personal portfolio for **Mandati Krishna Deepak Kumar Reddy**, a software developer specializing in Java, Spring Boot, React, REST APIs, SQL, cloud computing, and cyber security.
+A modern, responsive personal portfolio for **Mandati Krishna Deepak Kumar Reddy**, a Python-focused developer building web applications with Django. His GitHub projects also explore neural networks, game development, and autonomous systems. Internship experience includes Java full-stack development, cloud engineering, and frontend development.
 
 The portfolio presents my profile, education, internships, projects, technical skills, certifications, and professional links in a clean dark interface.
 
@@ -74,26 +74,32 @@ My_Portfolio/
 
 ### Languages
 
-- Java
 - Python
+- Java
 - JavaScript
 - SQL
 
 ### Frameworks and Libraries
 
+- Django
+- Flask
+- REST APIs
+- React
+- Angular
 - Spring Boot
 - Hibernate
 - Spring Security
-- React
-- Angular
-- REST APIs
-- Flask
-- Django
 
-### Databases and Cloud
+### Project Areas
 
-- MySQL
-- PostgreSQL
+- Web application development
+- Neural networks and digit recognition
+- Game development
+- Mathematical modeling and obstacle avoidance
+
+### Databases, Cloud, and Tools
+
+- MySQL and PostgreSQL
 - AWS
 - CI/CD
 - Git and GitHub
