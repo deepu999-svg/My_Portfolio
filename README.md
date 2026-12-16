@@ -8,11 +8,8 @@ The portfolio presents my profile, education, internships, projects, technical s
 
 ## Live Preview
 
-Open `index.html` directly in a browser, or run the site locally:
+https://deepu999-svg.github.io/My_Portfolio/     :- open this link
 
-```bash
-python3 -m http.server 4173
-```
 
 Then visit:
 
