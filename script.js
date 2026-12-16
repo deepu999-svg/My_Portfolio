@@ -1,17 +1,23 @@
-function toggleMenu() {
-    const menu = document.querySelector(".menu-links");
-    const icon = document.querySelector(".hamburger-icon");
-  
-    menu.classList.toggle("open");
-    icon.classList.toggle("open");
-  }
-  function set(){
-  let now = new Date();
-            let currentDate = now.toLocaleDateString();
-            let currentTime = now.toLocaleTimeString();
-  document.getElementById('date').innerText = ` ${currentDate} ${currentTime}`;
-  }
-  setInterval(set, 1000);
-  set();
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
 
-  
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("open");
+        menuToggle.classList.toggle("open", isOpen);
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("open");
+            menuToggle.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
+
+const year = document.getElementById("year");
+if (year) {
+    year.textContent = new Date().getFullYear();
+}

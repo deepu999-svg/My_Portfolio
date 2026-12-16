@@ -1,35 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
-    
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Krishna Deepak Kumar Reddy Mandati, software developer.">
+    <title>Deepak Mandati | Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
     <link rel="stylesheet" href="style.css">
-    <title> Deepak reddy Portfolio</title>
 </head>
 <body>
-   
-    <section class="home">
-        <div class="home-img">
-            <img src="https://i.postimg.cc/0yTw83N1/IMG-20240901-200824-removebg.png" alt="">
-        </div>
-        <div class="home-content">
-            <h1 class="glow-white">Hi, It's <span class="glow-red">Deepak</span></h1>
-            <h3 class="typing-text">I'm  <span></span></h3>
-            <p></p>
-            <div class="social-icons">
-                <a href="https://github.com/deepu999-svg"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.facebook.com/itsdeepakroi"><i class="fa-brands fa-facebook"></i></a>
-                <a href="https://www.instagram.com/deepak_mandati"><i class="fa-brands fa-instagram"></i></a>
-                <a href="mailto:deepakreddymandati@gmail.com"><i class="fa fa-envelope"></i></a>
-                
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Go to home">
+            <span>DM</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a class="active" href="index.html">Home</a>
+            <a href="me.html">About</a>
+            <a href="me.html#education">Education</a>
+            <a href="me.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <div class="availability">
+                    <span></span>
+                    Available for opportunities
+                </div>
+                <h1 id="hero-title">Hi, I’m <span>Deepak.</span></h1>
+                <h2>I build practical digital experiences.</h2>
+                <p class="intro">
+                    Software developer with B.Tech experience in Computer Science
+                    (Cyber Security), focused on Java, Spring Boot, React and AWS.
+                    I build secure, practical and user-focused applications.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button button-primary" href="me.html">
+                        Explore my profile
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a class="button button-secondary" href="mailto:deepakreddymandati@gmail.com">
+                        <i class="fa-regular fa-envelope"></i>
+                        Email me
+                    </a>
+                </div>
+
+                <div class="social-icons" aria-label="Social links">
+                    <a href="https://github.com/deepu999-svg" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.instagram.com/deepak_mandati" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://leetcode.com/u/deepu999-svg" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
+                        <i class="fa-solid fa-code"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/krishna-deepak-21f91a4621" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:deepakreddymandati@gmail.com" aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
             </div>
-            <a href="me.html" class="btn">Know more About me</a>
+
+            <div class="portrait-wrap" aria-label="Portrait of Deepak Mandati">
+                <div class="portrait-ring"></div>
+                <div class="portrait">
+                    <img src="Photo.jpeg" alt="Krishna Deepak Kumar Reddy Mandati">
+                </div>
+                <div class="tech-card">
+                    <span class="tech-card-icon"><i class="fa-solid fa-code"></i></span>
+                    <div>
+                        <strong>Developer</strong>
+                        <small>Java · React · AWS</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="tech-strip" aria-label="Core skills">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>React</span>
+            <span>SQL</span>
+            <span>AWS</span>
         </div>
-    </section>
-    
+    </main>
 </body>
 </html>

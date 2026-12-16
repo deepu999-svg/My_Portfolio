@@ -3,114 +3,224 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deepak reddy Portfolio</title>
+    <meta name="description" content="About Deepak Mandati, software developer and recent Computer Science graduate.">
+    <title>About | Deepak Mandati</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">    
-   <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="style2.css">
 </head>
 <body>
-   <div id="gg" class="nav">
-    <nav class="nav-bar" id="desktop-nav">
-        <a  href="index.html">HOME</a>
-        <a href="#about-me">ABOUT_ME</a>
-        <a href="#education">EDUCATION</a>
-        <a href="#contact">CONTACT</a>
-    </nav>
-</div>
-<nav id="hamburger-nav">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Go to home"><span>DM</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+            <span></span><span></span>
+        </button>
+        <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a class="active" href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#internship">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-    <div class="hamburger-menu">
-        <div class="logo">Deepak</div>
-      <div class="hamburger-icon" onclick="toggleMenu()">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <div class="menu-links">
-        <li><a href="index.html" onclick="toggleMenu()">HOME</a></li>
-        <li><a href="#ambout-me" onclick="toggleMenu()">ABOUT_ME</a></li>
-        <li><a href="#education" onclick="toggleMenu()">EDUCATION</a></li>
-        <li><a href="#contact" onclick="toggleMenu()">CONTACT</a></li>
-      </div>
-    </div>
-  </nav>
-
-    <div class="container">
-        <h2 class="name">KRISHNA DEEPAK KUMAR REDDY MANDATI</h2>
-        <h3 class="role">PROFESSIONAL SOFTWARE DEVELOPER</h3>
-        <p>As a passionate and dedicated software developer, I specialize in creating efficient, scalable, and user-friendly software solutions. With a strong foundation in computer science and hands-on experience in various programming languages, I am committed to delivering high-quality code and innovative solutions</p>
-    </div>
-    <section id="about-me">
-        <h2>About Me</h2>
-        <p class="self">Hello! I’m MANDATI KRISHNA DEEPAK KUMAR REDDY, a recent graduate in Computer Science and Engineering from JNTUK. With a strong foundation in programming languages such as Java, Python, and HTML/CSS, I am passionate about developing innovative software solutions. During my academic journey, I have worked on various projects, including [mention a notable project or two], which have honed my problem-solving and coding skills.
-
-            I am particularly interested in software development and have a keen interest in  web development, AI, machine learning. My goal is to leverage my technical expertise and creativity to contribute to impactful projects and collaborate with a dynamic team.
-            
-            In addition to my technical skills, I am a proactive learner and enjoy staying updated with the latest industry trends. </p>
-    </section>
-
-    <section id="education">
-        <h2>Education</h2>
-        <div class="section">
-        <div class="course">
-            <h3>Bachelor's of Technology in Computer Science</h3>
-            <p>Prakasam Engineering college, 2021 - 2025</p>
-            <p>GPA: 69%</p>
-        </div>
-        <div class="course">
-            <h3>Board of Intermidiate</h3>
-            <p>Prathibha Jr college, 2019 - 2021</p>
-            <p>GPA: 86%</p>
-        </div>
-    </div>
-    </section>
-
-    <section id="internship">
-        <h2>Internship's</h2>
-        <div class="section">
-        <div class="course">
-            <h3>WEB DEVELOPMENT</h3>
-            <p>During my web development internship at Brain O vision Private Limited, I was
-                actively involved in the design, development, and maintenance of web
-                applications.
+    <main>
+        <section class="profile-hero" id="about">
+            <div class="profile-photo">
+                <img src="Photo.jpeg" alt="Portrait of Krishna Deepak Kumar Reddy Mandati">
+            </div>
+            <div class="profile-copy">
+                <p class="eyebrow">About me</p>
+                <h1>Krishna Deepak Kumar Reddy <span>Mandati</span></h1>
+                <p class="role">Software Developer · Cyber Security · Full Stack</p>
+                <p class="summary">
+                    I’m a Computer Science (Cyber Security) graduate with internship experience
+                    in full-stack development, cloud engineering and frontend development.
+                    I build REST APIs and web applications with Java, Spring Boot, React and SQL,
+                    and apply secure authentication and authorization practices.
                 </p>
-          
-        </div>
-        <div class="course">
-            <h3>CLOUD COMPUTING</h3>
-            <p>During my intiemship intiemship at Excel Company, I worked closely with the
-                cloud computing team to support the development and deployment of cloudbased solutions
-                </p>
-           
-        </div>
-    </div>
-    </section>
+                <div class="quick-links">
+                    <a class="button" href="#contact">Let’s connect <i class="fa-solid fa-arrow-right"></i></a>
+                    <a class="text-link" href="mailto:deepakreddymandati@gmail.com"><i class="fa-regular fa-envelope"></i> Email</a>
+                </div>
+            </div>
+        </section>
 
-    <section id="skills-interests">
-        <h2>Skill & Interest</h2>
-        <ul>
-            <li>Java full Stack</li>
-            <li>Web development</li>
-            <li>Python Applications</li>
-            <li>SQL</li>
-            <li>network Security</li>
-        </ul>
-    </section>
+        <section class="content-section" id="education">
+            <div class="section-heading">
+                <p class="eyebrow">Background</p>
+                <h2>Education</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-card">
+                    <div class="timeline-marker"></div>
+                    <div>
+                        <p class="meta">2021 — 2025</p>
+                        <h3>B.Tech in Computer Science (Cyber Security)</h3>
+                        <p>Prakasam Engineering College</p>
+                        <span class="grade">CGPA: 7.65 / 10</span>
+                    </div>
+                </article>
+                <article class="timeline-card">
+                    <div class="timeline-marker"></div>
+                    <div>
+                        <p class="meta">2019 — 2021</p>
+                        <h3>Intermediate Education</h3>
+                        <p>Prathibha Junior College — MPC</p>
+                        <span class="grade">86% overall</span>
+                    </div>
+                </article>
+                <article class="timeline-card">
+                    <div class="timeline-marker"></div>
+                    <div>
+                        <p class="meta">SSC</p>
+                        <h3>Secondary School</h3>
+                        <p>ZPHS Boys, Markapur</p>
+                        <span class="grade">CGPA: 6.8 / 10</span>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-   
-  <center><h2>Contact Me</h2></center> 
-       <section id="contact" class="con">
-        <div class="social-icons">
-            <a href="https://github.com/deepu999-svg" class="fa fa-github"></a>
-            <a href="mailto:deepakreddymamdati@gmail.com" class="fa fa-envelope"></a>
-            <a href="https://www.instagram.com/deepak_mandati" class="fa fa-instagram"></a>
-            <a href="https://www.facebook.com/itsdeepakroi" class="fa fa-facebook"></a>
+        <section class="content-section" id="internship">
+            <div class="section-heading">
+                <p class="eyebrow">Experience</p>
+                <h2>Internships</h2>
+            </div>
+            <div class="card-grid">
+                <article class="experience-card">
+                    <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                    <p class="meta">Dec 2024 — Apr 2025</p>
+                    <h3>Full Stack Developer Intern · ExcelR</h3>
+                    <p>
+                        Built full-stack components with Java, Spring Boot, Hibernate and React.
+                        Developed REST APIs and wrote and optimized SQL queries.
+                    </p>
+                </article>
+                <article class="experience-card">
+                    <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+                    <p class="meta">Jun 2024 — Sep 2024</p>
+                    <h3>Cloud Engineer Intern · ExcelR</h3>
+                    <p>
+                        Deployed applications and configured environments on AWS.
+                        Worked with CI/CD pipelines, cloud monitoring and deployment workflows.
+                    </p>
+                </article>
+                <article class="experience-card">
+                    <div class="card-icon"><i class="fa-solid fa-window-maximize"></i></div>
+                    <p class="meta">Apr 2024 — Jun 2024</p>
+                    <h3>Frontend Developer · Brainov Technologies</h3>
+                    <p>
+                        Developed responsive interfaces with React and Angular.
+                        Implemented layouts and interactive features with HTML, CSS and JavaScript.
+                    </p>
+                </article>
+            </div>
+        </section>
 
-        </div>
-    </section>
-   
-    <footer style="margin-bottom: 10px;">
-       <p style="margin-bottom: 5px;"> PORTFOLIO <span id="date"></span></p>
+        <section class="content-section" id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">Selected work</p>
+                <h2>Projects</h2>
+            </div>
+            <div class="card-grid">
+                <article class="experience-card">
+                    <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <p class="meta">Python</p>
+                    <h3><a href="https://github.com/deepu999-svg/Ship_Board_Team_Issue_Tracking" target="_blank" rel="noopener noreferrer">Ship Board Team Issue Tracking <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                    <p>
+                        A team issue-tracking project for organizing and managing software project tasks.
+                    </p>
+                </article>
+                <article class="experience-card">
+                    <div class="card-icon"><i class="fa-solid fa-crosshairs"></i></div>
+                    <p class="meta">Python</p>
+                    <h3><a href="https://github.com/deepu999-svg/python-shooter-game" target="_blank" rel="noopener noreferrer">Python Shooter Game <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                    <p>
+                        A Python-built shooter game created to practice game logic, controls and graphics.
+                    </p>
+                </article>
+                <article class="experience-card">
+                    <div class="card-icon"><i class="fa-solid fa-gamepad"></i></div>
+                    <p class="meta">Python</p>
+                    <h3><a href="https://github.com/deepu999-svg/Shitty_game" target="_blank" rel="noopener noreferrer">Shitty Game <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                    <p>
+                        A nostalgic 90s-style game experience, designed for simple play and experimentation.
+                    </p>
+                </article>
+                <article class="experience-card">
+                    <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                    <p class="meta">Python · Neural Networks</p>
+                    <h3><a href="https://github.com/deepu999-svg/Neural-Network-With-data-to-train-on-digits-recognition" target="_blank" rel="noopener noreferrer">Digit Recognition Neural Network <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                    <p>
+                        A four-stage neural network model with training data for understanding digit recognition concepts.
+                    </p>
+                </article>
+                <article class="experience-card">
+                    <div class="card-icon"><i class="fa-solid fa-car-side"></i></div>
+                    <p class="meta">Python · Mathematical Modeling</p>
+                    <h3><a href="https://github.com/deepu999-svg/A-mathamatical-model-for-car-to-drive-it-self-avoiding-obstacles" target="_blank" rel="noopener noreferrer">Self-Driving Car Model <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                    <p>
+                        A mathematical model exploring autonomous movement and obstacle avoidance for a car.
+                    </p>
+                </article>
+                <article class="experience-card">
+                    <div class="card-icon"><i class="fa-solid fa-id-card"></i></div>
+                    <p class="meta">HTML · CSS · JavaScript</p>
+                    <h3><a href="https://github.com/deepu999-svg/My_Portfolio" target="_blank" rel="noopener noreferrer">Personal Portfolio <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                    <p>
+                        A responsive developer portfolio showcasing my profile, experience, skills and projects.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">Capabilities</p>
+                <h2>Skills &amp; interests</h2>
+            </div>
+            <div class="skill-list">
+                <span>Java &amp; Spring Boot</span>
+                <span>React &amp; Angular</span>
+                <span>Python</span>
+                <span>REST APIs &amp; SQL</span>
+                <span>HTML &amp; CSS</span>
+                <span>AWS &amp; CI/CD</span>
+                <span>Spring Security</span>
+                <span>Git &amp; GitHub</span>
+                <span>Full Stack · ExcelR</span>
+                <span>Cloud Engineering · ExcelR</span>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div>
+                <p class="eyebrow">Get in touch</p>
+                <h2>Have an opportunity or an idea?</h2>
+            </div>
+            <div class="contact-actions">
+                <a class="button" href="mailto:deepakreddymandati@gmail.com">
+                    <i class="fa-regular fa-envelope"></i> Email me
+                </a>
+                <a class="social-link" href="https://github.com/deepu999-svg" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a class="social-link" href="https://linkedin.com/in/krishna-deepak-21f91a4621" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a class="social-link" href="https://www.instagram.com/deepak_mandati" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Deepak Mandati</p>
     </footer>
     <script src="script.js"></script>
 </body>
